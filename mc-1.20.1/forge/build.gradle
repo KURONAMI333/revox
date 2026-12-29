@@ -1,0 +1,51 @@
+plugins {
+    id 'multiloader-loader'
+    id 'net.neoforged.moddev.legacyforge'
+    id 'idea'
+}
+
+legacyForge {
+    version = "${minecraft_version}-${forge_version}"
+    parchment {
+        minecraftVersion = parchment_minecraft
+        mappingsVersion = parchment_version
+    }
+    runs {
+        client {
+            client()
+        }
+        server {
+            server()
+            programArgument '--nogui'
+        }
+    }
+    mods {
+        "${mod_id}" {
+            sourceSet sourceSets.main
+        }
+    }
+}
+
+base {
+    archivesName = "${mod_id}-${mod_version}+forge-${minecraft_version}"
+}
+
+dependencies {
+    compileOnly project(':common')
+}
+
+tasks.named('reobfJar') {
+    archiveFileName.set("${mod_id}-${mod_version}+forge-${minecraft_version}.jar")
+}
+
+tasks.named('javadoc', Javadoc) {
+    source = fileTree(rootProject.file('../core/src/main/java').absolutePath) {
+        include 'com/kuronami/revox/api/**'
+    }
+    options.encoding = 'UTF-8'
+    options.addStringOption('Xdoclint:none', '-quiet')
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}

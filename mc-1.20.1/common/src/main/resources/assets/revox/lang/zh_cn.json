@@ -1,0 +1,19 @@
+{
+  "revox.configuration.title": "ReVox 设置",
+  "revox.configuration.section.revox.client.toml": "ReVox 引擎",
+  "revox.configuration.section.revox.client.toml.title": "ReVox 客户端引擎",
+  "revox.configuration.qualityPreset": "画质预设",
+  "revox.configuration.qualityPreset.tooltip": "控制由 ReVox 驱动的模组的计算预算与 LOD 距离（关闭 / 低 / 标准 / 高）。",
+  "revox.configuration.simHz": "模拟频率 (Hz)",
+  "revox.configuration.simHz.tooltip": "每秒物理模拟与重新体素化的更新频率（12–60，默认 20）。",
+  "revox.configuration.windStrength": "风力强度",
+  "revox.configuration.windStrength.tooltip": "全局共享风场的强度倍率（0.0–2.5，默认 1.0）。",
+  "revox.configuration.playerPush": "实体与玩家推动",
+  "revox.configuration.playerPush.tooltip": "允许附近的玩家和实体推动并扰动体素化的布料与悬挂物体。",
+  "revox.configuration.vanillaShadeMode": "原版着色模式",
+  "revox.configuration.vanillaShadeMode.tooltip": "未启用光影时：1 = 方块式朝向面着色（与羊毛一致），0 = 真实外向法线着色。",
+  "revox.quality.off": "关闭",
+  "revox.quality.low": "低",
+  "revox.quality.standard": "标准",
+  "revox.quality.high": "高"
+}

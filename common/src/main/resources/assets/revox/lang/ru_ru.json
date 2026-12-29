@@ -1,0 +1,19 @@
+{
+  "revox.configuration.title": "Настройки ReVox",
+  "revox.configuration.section.revox.client.toml": "Движок ReVox",
+  "revox.configuration.section.revox.client.toml.title": "Клиентский движок ReVox",
+  "revox.configuration.qualityPreset": "Профиль качества",
+  "revox.configuration.qualityPreset.tooltip": "Задаёт активные бюджеты и дистанцию LOD для модов на базе ReVox (Выкл. / Низкое / Стандартное / Высокое).",
+  "revox.configuration.simHz": "Частота симуляции (Гц)",
+  "revox.configuration.simHz.tooltip": "Частота обновления физики и ревокселизации в секунду (12–60, по умолчанию 20).",
+  "revox.configuration.windStrength": "Сила ветра",
+  "revox.configuration.windStrength.tooltip": "Глобальный множитель общего поля ветра (0.0–2.5, по умолчанию 1.0).",
+  "revox.configuration.playerPush": "Толчки сущностей и игроков",
+  "revox.configuration.playerPush.tooltip": "Позволяет игрокам и сущностям рядом толкать и колыхать вокселизированные ткани и подвесные объекты.",
+  "revox.configuration.vanillaShadeMode": "Ванильное затенение",
+  "revox.configuration.vanillaShadeMode.tooltip": "Без шейдеров: 1 = блочное направленное затенение граней (как у шерсти), 0 = истинные внешние нормали.",
+  "revox.quality.off": "Выкл.",
+  "revox.quality.low": "Низкое",
+  "revox.quality.standard": "Стандартное",
+  "revox.quality.high": "Высокое"
+}

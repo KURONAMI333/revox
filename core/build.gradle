@@ -1,0 +1,41 @@
+plugins {
+    id 'java-library'
+}
+
+// Keep build outputs isolated per root Gradle invocation (1.21.1 / mc-1.20.1 / mc-26.3).
+layout.buildDirectory = file("${rootProject.layout.buildDirectory.get().asFile}/core-build")
+
+java {
+    withSourcesJar()
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    testImplementation platform('org.junit:junit-bom:5.10.2')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 17
+}
+
+tasks.named('test', Test) {
+    useJUnitPlatform()
+    systemProperty 'revox.coreDir', projectDir.absolutePath
+}
+
+configurations {
+    coreJava {
+        canBeResolved = false
+        canBeConsumed = true
+    }
+}
+
+artifacts {
+    coreJava file('src/main/java')
+}

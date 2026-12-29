@@ -1,0 +1,19 @@
+{
+  "revox.configuration.title": "ReVox Settings",
+  "revox.configuration.section.revox.client.toml": "ReVox Engine",
+  "revox.configuration.section.revox.client.toml.title": "ReVox Client Engine",
+  "revox.configuration.qualityPreset": "Quality Preset",
+  "revox.configuration.qualityPreset.tooltip": "Controls active budgets and LOD distances for mods powered by ReVox (OFF / LOW / STANDARD / HIGH).",
+  "revox.configuration.simHz": "Simulation Rate (Hz)",
+  "revox.configuration.simHz.tooltip": "Physics and re-voxelization update rate per second (12-60, default 20).",
+  "revox.configuration.windStrength": "Wind Strength",
+  "revox.configuration.windStrength.tooltip": "Global multiplier for the shared wind field (0.0-2.5, default 1.0).",
+  "revox.configuration.playerPush": "Entity & Player Push",
+  "revox.configuration.playerPush.tooltip": "Allow nearby players and entities to push and disturb voxelized cloth and hanging objects.",
+  "revox.configuration.vanillaShadeMode": "Vanilla Shading Mode",
+  "revox.configuration.vanillaShadeMode.tooltip": "When shaders are off: 1 = block-like directional face shading (matches wool), 0 = true outward normals.",
+  "revox.quality.off": "Off",
+  "revox.quality.low": "Low",
+  "revox.quality.standard": "Standard",
+  "revox.quality.high": "High"
+}

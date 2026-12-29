@@ -1,0 +1,19 @@
+{
+  "revox.configuration.title": "ReVox-Einstellungen",
+  "revox.configuration.section.revox.client.toml": "ReVox-Engine",
+  "revox.configuration.section.revox.client.toml.title": "ReVox-Client-Engine",
+  "revox.configuration.qualityPreset": "Qualitätsvorgabe",
+  "revox.configuration.qualityPreset.tooltip": "Steuert aktive Budgets und LOD-Distanzen für Mods auf ReVox-Basis (Aus / Niedrig / Standard / Hoch).",
+  "revox.configuration.simHz": "Simulationsrate (Hz)",
+  "revox.configuration.simHz.tooltip": "Aktualisierungsrate pro Sekunde für Physik und Re-Voxelisierung (12–60, Standard 20).",
+  "revox.configuration.windStrength": "Windstärke",
+  "revox.configuration.windStrength.tooltip": "Globaler Multiplikator für das gemeinsame Windfeld (0.0–2.5, Standard 1.0).",
+  "revox.configuration.playerPush": "Objekt- & Spielerschub",
+  "revox.configuration.playerPush.tooltip": "Erlaubt nahen Spielern und Kreaturen, voxelisierte Stoffe und hängende Objekte anzustoßen.",
+  "revox.configuration.vanillaShadeMode": "Vanilla-Schattierungsmodus",
+  "revox.configuration.vanillaShadeMode.tooltip": "Ohne Shader: 1 = blockartige Flächenschattierung (wie Wolle), 0 = echte Außennormalen.",
+  "revox.quality.off": "Aus",
+  "revox.quality.low": "Niedrig",
+  "revox.quality.standard": "Standard",
+  "revox.quality.high": "Hoch"
+}

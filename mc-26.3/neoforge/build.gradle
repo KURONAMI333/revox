@@ -1,0 +1,45 @@
+plugins {
+    id 'multiloader-loader'
+    id 'net.neoforged.moddev'
+    id 'idea'
+}
+
+base {
+    archivesName = mod_id
+}
+
+neoForge {
+    version = neoforge_version
+
+    runs {
+        client {
+            client()
+        }
+        server {
+            server()
+            programArgument '--nogui'
+        }
+    }
+
+    mods {
+        "${mod_id}" {
+            sourceSet(sourceSets.main)
+        }
+    }
+}
+
+tasks.named('jar', Jar) {
+    archiveFileName.set("${mod_id}-${mod_version}+neoforge-${minecraft_version}.jar")
+}
+
+tasks.named('javadoc', Javadoc) {
+    source = fileTree(rootProject.file('../core/src/main/java').absolutePath) {
+        include 'com/kuronami/revox/api/**'
+    }
+    options.encoding = 'UTF-8'
+    options.addStringOption('Xdoclint:none', '-quiet')
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}

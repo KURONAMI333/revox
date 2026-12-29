@@ -1,0 +1,47 @@
+plugins {
+    id 'multiloader-common'
+}
+
+configurations {
+    commonJava {
+        canBeResolved = true
+    }
+    commonResources {
+        canBeResolved = true
+    }
+    coreJava {
+        canBeResolved = true
+    }
+}
+
+dependencies {
+    compileOnly project(':core')
+    compileOnly project(':common')
+    coreJava project(path: ':core', configuration: 'coreJava')
+    commonJava project(path: ':common', configuration: 'commonJava')
+    commonResources project(path: ':common', configuration: 'commonResources')
+}
+
+tasks.named('compileJava', JavaCompile) {
+    dependsOn(configurations.coreJava, configurations.commonJava)
+    source(configurations.coreJava)
+    source(configurations.commonJava)
+}
+
+processResources {
+    dependsOn(configurations.commonResources)
+    from(configurations.commonResources)
+}
+
+tasks.named('javadoc', Javadoc).configure {
+    dependsOn(configurations.coreJava, configurations.commonJava)
+    source(configurations.coreJava)
+    source(configurations.commonJava)
+}
+
+tasks.named('sourcesJar', Jar) {
+    dependsOn(configurations.coreJava, configurations.commonJava, configurations.commonResources)
+    from(configurations.coreJava)
+    from(configurations.commonJava)
+    from(configurations.commonResources)
+}

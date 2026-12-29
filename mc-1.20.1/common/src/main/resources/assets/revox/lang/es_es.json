@@ -1,0 +1,19 @@
+{
+  "revox.configuration.title": "Ajustes de ReVox",
+  "revox.configuration.section.revox.client.toml": "Motor ReVox",
+  "revox.configuration.section.revox.client.toml.title": "Motor de cliente ReVox",
+  "revox.configuration.qualityPreset": "Preajuste de calidad",
+  "revox.configuration.qualityPreset.tooltip": "Controla los presupuestos activos y distancias LOD para los mods impulsados por ReVox (Desactivado / Bajo / Estándar / Alto).",
+  "revox.configuration.simHz": "Frecuencia de simulación (Hz)",
+  "revox.configuration.simHz.tooltip": "Frecuencia de actualización por segundo para la física y revoxelización (12-60, por defecto 20).",
+  "revox.configuration.windStrength": "Intensidad del viento",
+  "revox.configuration.windStrength.tooltip": "Multiplicador global para el campo de viento compartido (0.0-2.5, por defecto 1.0).",
+  "revox.configuration.playerPush": "Empuje de entidades y jugadores",
+  "revox.configuration.playerPush.tooltip": "Permite que jugadores y entidades cercanos empujen y agiten telas voxelizadas y objetos colgantes.",
+  "revox.configuration.vanillaShadeMode": "Modo de sombreado Vanilla",
+  "revox.configuration.vanillaShadeMode.tooltip": "Sin shaders activos: 1 = sombreado direccional tipo bloque (igual que la lana), 0 = normales reales hacia afuera.",
+  "revox.quality.off": "Desactivado",
+  "revox.quality.low": "Bajo",
+  "revox.quality.standard": "Estándar",
+  "revox.quality.high": "Alto"
+}

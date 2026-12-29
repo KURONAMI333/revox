@@ -1,0 +1,19 @@
+{
+  "revox.configuration.title": "ReVox 設定",
+  "revox.configuration.section.revox.client.toml": "ReVox エンジン",
+  "revox.configuration.section.revox.client.toml.title": "ReVox クライアントエンジン",
+  "revox.configuration.qualityPreset": "品質プリセット",
+  "revox.configuration.qualityPreset.tooltip": "ReVox を利用する MOD の処理予算と LOD 距離を一括設定します（オフ / 低 / 標準 / 高）。",
+  "revox.configuration.simHz": "シミュレーション頻度 (Hz)",
+  "revox.configuration.simHz.tooltip": "1 秒あたりの物理演算と再ボクセル化の更新回数（12〜60、既定値 20）。",
+  "revox.configuration.windStrength": "風の強さ",
+  "revox.configuration.windStrength.tooltip": "共有風場全体の倍率（0.0〜2.5、既定値 1.0）。",
+  "revox.configuration.playerPush": "エンティティ・プレイヤーの押し出し",
+  "revox.configuration.playerPush.tooltip": "近くのプレイヤーやエンティティが、ボクセル化された布や吊り下げ物を押して揺らせるようにします。",
+  "revox.configuration.vanillaShadeMode": "バニラ陰影モード",
+  "revox.configuration.vanillaShadeMode.tooltip": "シェーダー未使用時の陰影計算: 1 = ブロック風の面方向陰影（羊毛に一致）、0 = 実際の外向き法線。",
+  "revox.quality.off": "オフ",
+  "revox.quality.low": "低",
+  "revox.quality.standard": "標準",
+  "revox.quality.high": "高"
+}

@@ -1,0 +1,19 @@
+{
+  "revox.configuration.title": "ReVox 설정",
+  "revox.configuration.section.revox.client.toml": "ReVox 엔진",
+  "revox.configuration.section.revox.client.toml.title": "ReVox 클라이언트 엔진",
+  "revox.configuration.qualityPreset": "품질 프리셋",
+  "revox.configuration.qualityPreset.tooltip": "ReVox 기반 모드의 활성 처리량과 LOD 거리를 제어합니다 (끄기 / 낮음 / 표준 / 높음).",
+  "revox.configuration.simHz": "시뮬레이션 빈도 (Hz)",
+  "revox.configuration.simHz.tooltip": "초당 물리 연산 및 재복셀화 갱신 횟수입니다 (12-60, 기본값 20).",
+  "revox.configuration.windStrength": "바람 세기",
+  "revox.configuration.windStrength.tooltip": "공유 바람장의 전역 배율입니다 (0.0-2.5, 기본값 1.0).",
+  "revox.configuration.playerPush": "엔티티 및 플레이어 밀기",
+  "revox.configuration.playerPush.tooltip": "가까운 플레이어와 엔티티가 복셀화된 천과 매달린 물체를 밀고 흔들 수 있게 합니다.",
+  "revox.configuration.vanillaShadeMode": "바닐라 음영 모드",
+  "revox.configuration.vanillaShadeMode.tooltip": "셰이더가 꺼져 있을 때: 1 = 블록형 방향 면 음영(양털과 동일), 0 = 실제 외향 법선 사용.",
+  "revox.quality.off": "끄기",
+  "revox.quality.low": "낮음",
+  "revox.quality.standard": "표준",
+  "revox.quality.high": "높음"
+}
